@@ -58,6 +58,7 @@ Runnable examples live under [`language/zig/examples`](language/zig/examples).
 | [event-sink](language/zig/examples/event-sink) | This example uses Zig Core sink composition to fan out events and filter the tool-only stream. |
 | [hitl](language/zig/examples/hitl) | This example demonstrates a write tool that requires human approval: |
 | [identity-policy](language/zig/examples/identity-policy) | This example binds a trusted principal to policy decisions and rejects missing, role-mismatched, and tenant-mismatched actions. |
+| [kelivela](language/zig/examples/kelivela) | The Zig Core exposes `kelivela_adapter.Session` and its five `fs.*` tools in `language/zig/src/kelivela_adapter.zig`. The KELIVELA client in `language/zig/src/kelivela.zig` accepts a caller-supplied `Transport`. |
 | [live-model](language/zig/examples/live-model) | This example connects the Zig Core OpenAI-compatible adapter to an OpenAI-compatible endpoint and registers one low-risk `get_time` tool. |
 | [mcp](language/zig/examples/mcp) | This example uses a caller-owned in-process transport with the Zig MCP client. |
 | [provider-fallback](language/zig/examples/provider-fallback) | This example calls a fallback only after the primary fails and preserves the primary failure when both fail. |
