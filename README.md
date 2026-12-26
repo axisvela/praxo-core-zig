@@ -9,10 +9,10 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `praxo-core-zig` |
 | Registry | Source |
 | Build | Source build (see README) |
-| Current version | `0.21.0` |
+| Current version | `0.22.0` |
 | Registry publication | not published |
-| Publication status | source-only; source tag zig/v0.21.0 |
-| Canonical source tag | [`zig/v0.21.0`](https://github.com/axisvela/praxo-core/tree/zig/v0.21.0) |
+| Publication status | source-only; source tag zig/v0.22.0 |
+| Canonical source tag | [`zig/v0.22.0`](https://github.com/axisvela/praxo-core/tree/zig/v0.22.0) |
 | Tier | Core |
 | Contract | `SPEC_VERSION` `0.4.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/zig/ |
@@ -20,14 +20,7 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 
 ## Highlights
 
-- OpenAI-compatible model: native
-- Anthropic model: native
-- Gemini model: native
-- MCP client: native
-- Harmovela sink: native
-- OpenTelemetry sink: native
-- Subagent delegation: native (synchronous seam)
-- Retriever: native
+- Planned source tag: `zig/v0.22.0`
 
 ## Quick start
 
@@ -106,8 +99,10 @@ zig test src/otel_test.zig
 zig test src/retriever_test.zig
 zig test src/delegation_test.zig
 zig test src/candidate_test.zig
+zig test src/portable_shared_test.zig
 python api-snapshot.py --check
 python api-snapshot.py --candidate --check
+python tests/run_spec04_artifact_consumer.py
 ```
 
 This mirror contains the language source and the shared `spec/` vectors, so the implementation can be built and tested here. See [`language/zig/README.md`](language/zig/README.md) for the exact commands. The monorepo CI runs conformance, API snapshot, and native tests for this implementation.
