@@ -9,18 +9,18 @@ PRAXO-CORE (also written praxocore) is an embeddable, MIT-licensed agent framewo
 | Package | `praxo-core-zig` |
 | Registry | Source |
 | Build | Source build (see README) |
-| Current version | `0.23.0` |
+| Current version | `0.24.0` |
 | Registry publication | not published |
-| Publication status | source-only; source tag zig/v0.23.0 (pushed; SPEC_VERSION 0.4.0) |
-| Canonical source tag | [`zig/v0.23.0`](https://github.com/axisvela/praxo-core/tree/zig/v0.23.0) |
+| Publication status | source-only; source tag zig/v0.24.0 (pushed; SPEC_VERSION 0.4.0) |
+| Canonical source tag | `zig/v0.24.0` (staged, not created) |
 | Tier | Core |
-| Contract | `SPEC_VERSION` `0.4.0` |
+| Contract | `SPEC_VERSION` `0.5.0` |
 | Documentation | https://axisvela.github.io/praxo-core/languages/zig/ |
 | License | MIT |
 
 ## Highlights
 
-- Planned source tag: `zig/v0.23.0`
+- Planned source tag: `zig/v0.24.0`
 
 ## Quick start
 
